@@ -90,12 +90,12 @@ function initSmoothScroll() {
 
 // ---- Typing Effect ----
 const PHRASES = [
-    'Technology & Engineering Leader',
-    'Platform Strategy Expert',
-    'AI-Native Transformation Leader',
+    'Global Engineering Leader',
+    'Payments & Fintech Platforms Leader',
+    'Head of Engineering – India',
     'Microsoft Azure MVP',
-    'Cloud Architect',
-    'Engineering Org Builder',
+    'Cloud & AI-Native Engineering',
+    'PCI-DSS & VAPT Leader',
 ];
 
 function initTyping() {
