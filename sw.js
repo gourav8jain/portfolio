@@ -1,7 +1,7 @@
 // Service Worker for Portfolio Website - Performance Optimized
-const CACHE_NAME = 'portfolio-v2.0.0';
-const STATIC_CACHE = 'static-v2.0.0';
-const DYNAMIC_CACHE = 'dynamic-v2.0.0';
+const CACHE_NAME = 'portfolio-v2.1.0';
+const STATIC_CACHE = 'static-v2.1.0';
+const DYNAMIC_CACHE = 'dynamic-v2.1.0';
 
 // Critical resources to cache immediately
 const STATIC_URLS = [
